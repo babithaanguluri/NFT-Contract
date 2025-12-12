@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  hardhat:
+    build: .
+    container_name: hardhat-env
+    volumes:
+      - .:/app
+    command: ["npx", "hardhat", "test"]
